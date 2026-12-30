@@ -15,7 +15,9 @@ if st.button("predict sentiment"):
         prediction=model.predict(vector)[0]
         if prediction=="positive":
             st.success(f"prediction:{prediction.capitalize()}")
-        else:
+        elif prediction=="negitive":
             st.error(f"prediction:{prediction.capitalize()}")
+        else:
+            st.warning(f"prediction:{prediction.capitalize()}")
     else:
         st.warning("please enter some text")

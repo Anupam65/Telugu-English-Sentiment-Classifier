@@ -93,3 +93,6 @@ python -m streamlit run app.py
 - Expand support for more code-mixed languages.
 
 
+## Live Demo
+
+Try the application here: [Telugu-English Sentiment Analysis](https://telugu-english-sentiment.streamlit.app/)
